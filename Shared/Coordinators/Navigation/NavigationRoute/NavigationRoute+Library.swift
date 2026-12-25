@@ -49,6 +49,19 @@ extension NavigationRoute {
         }
     }
 
+    #if os(tvOS)
+    /// A Movies or TV library with Recommended / Library / Collections / Genres tabs.
+    @MainActor
+    static func libraryTabs(library: BaseItemDto) -> NavigationRoute {
+        NavigationRoute(
+            id: "library-tabs-\(library.id ?? library.displayTitle)",
+            withNamespace: { .push(.zoom(sourceID: "item", namespace: $0)) }
+        ) {
+            LibraryTabsView(library: library)
+        }
+    }
+    #endif
+
     @MainActor
     static func library<Library: PagingLibrary>(
         library: Library,

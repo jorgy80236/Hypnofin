@@ -35,23 +35,20 @@ struct FilterBarModifier: ViewModifier {
     private var filters: some View {
         let availableTypes = viewModel.availableFilterTypes(from: types)
 
-        VStack(spacing: 20) {
-            ForEach(subviews: FilterTrack(
+        // A row across the top, under the title. Buttons widen to show their
+        // label when focused.
+        HStack(spacing: 20) {
+            FilterTrack(
                 focus: $focusedFilter,
                 types: availableTypes,
                 viewModel: viewModel,
-                iconEdge: edge,
+                iconEdge: .leading,
                 style: .compact
-            )) { button in
-                Color.clear
-                    .frame(width: filterDiameter, height: filterDiameter)
-                    .overlay(alignment: edge == .leading ? .leading : .trailing) {
-                        button
-                    }
-            }
+            )
+
+            Spacer(minLength: 0)
         }
-        .scrollIfLargerThanContainer()
-        .frame(width: filterDiameter)
+        .frame(height: filterDiameter)
         .coordinatedFocusScope(
             $focusedFilter,
             values: availableTypes.map(FilterTrack.FocusTarget.filter)
@@ -66,12 +63,13 @@ struct FilterBarModifier: ViewModifier {
         } else {
             content
                 .focusSection()
-                .safeAreaInset(edge: edge, alignment: .center, spacing: 0) {
+                .safeAreaInset(edge: .top, alignment: .leading, spacing: 0) {
                     filters
                         .coordinatedFocus(.secondary)
-                        .padding(edge.asEdgeSet, viewLayout.itemSpacing)
+                        .focusSection()
+                        .padding(.horizontal, viewLayout.itemSpacing)
+                        .padding(.vertical, viewLayout.itemSpacing / 2)
                 }
-                .ignoresSafeArea(.all, edges: edge.asEdgeSet)
         }
     }
 }

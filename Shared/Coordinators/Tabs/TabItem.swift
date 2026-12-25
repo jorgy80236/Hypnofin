@@ -90,6 +90,9 @@ extension TabItem {
             title: title,
             systemImage: systemName
         ) {
+            #if os(tvOS)
+            LibraryTabsView(title: title, itemTypes: filters.itemTypes)
+            #else
             PagingLibraryView(
                 library: ItemLibrary(
                     parent: BaseItemDto(name: title),
@@ -99,6 +102,7 @@ extension TabItem {
             .if(ViewLayout.platformDefault.isLarge) { view in
                 view.toolbar(.hidden, for: .navigationBar)
             }
+            #endif
         }
     }
 

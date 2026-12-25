@@ -43,7 +43,7 @@ struct PagingLibraryView<Library: PagingLibrary>: View where Library.Element: Li
     private var viewModel: PagingLibraryViewModel<Library>
 
     @StateObject
-    private var focusCoordinator = FocusCoordinator(waitingFor: Focus.firstElement.rawValue)
+    private var focusCoordinator: FocusCoordinator
 
     @StoredValue
     private var parentLibraryStyle: LibraryStyle
@@ -53,6 +53,9 @@ struct PagingLibraryView<Library: PagingLibrary>: View where Library.Element: Li
 
     @ViewContextContains(.isTabRoot)
     private var isTabRoot
+
+    @Environment(\.hidesPagingLibraryTitle)
+    private var hidesTitle
 
     private let displayTitle: String?
 
@@ -81,8 +84,13 @@ struct PagingLibraryView<Library: PagingLibrary>: View where Library.Element: Li
         rememberIndividualLibraryStyle ? $parentLibraryStyle : $defaultLibraryStyle
     }
 
-    init(library: Library, displayTitle: String? = nil) {
+    /// - Parameter waitsForInitialFocus: Keep the options disabled until the first item is focused.
+    ///   Pass false when something else on screen (such as the library tabs) holds the initial focus.
+    init(library: Library, displayTitle: String? = nil, waitsForInitialFocus: Bool = true) {
         self.displayTitle = displayTitle
+        self._focusCoordinator = StateObject(
+            wrappedValue: waitsForInitialFocus ? FocusCoordinator(waitingFor: Focus.firstElement.rawValue) : FocusCoordinator()
+        )
         self._parentLibraryStyle = StoredValue(.User.libraryStyle(id: library.parent.pagingLibraryID))
         self._viewModel = State(initialValue: PagingLibraryViewModel(library: library))
     }
@@ -91,6 +99,7 @@ struct PagingLibraryView<Library: PagingLibrary>: View where Library.Element: Li
         #if os(tvOS)
         // When the header is hidden, the grid accounts for the top safe area.
         var insets = frame.safeAreaInsets
+        // Off the tab root, the title and options sit above the grid, which starts below them.
         insets.top = isTabRoot ? max(insets.top, frameForParentView[.tabView]?.safeAreaInsets.top ?? 0) : 0
         return insets + viewLayout.itemSpacing
         #else
@@ -126,7 +135,7 @@ struct PagingLibraryView<Library: PagingLibrary>: View where Library.Element: Li
                     #endif
             }
             #if os(tvOS)
-            .header(isVisible: !isTabRoot) {
+            .header(isVisible: false) {
                     Text(displayTitle ?? viewModel.library.parent.displayTitle)
                         .font(.largeTitle)
                         .fontWeight(.bold)
@@ -153,7 +162,8 @@ struct PagingLibraryView<Library: PagingLibrary>: View where Library.Element: Li
             }
             .contentInsetAdjustmentBehavior(.never)
             #if os(tvOS)
-            .ignoresSafeArea()
+            // Off the tab root, stay below the title and options instead of scrolling under them.
+            .ignoresSafeArea(edges: isTabRoot ? .all : [.horizontal, .bottom])
             #else
             .ignoresSafeArea(edges: .vertical)
             #endif
@@ -232,6 +242,18 @@ struct PagingLibraryView<Library: PagingLibrary>: View where Library.Element: Li
         Group {
             #if os(tvOS)
             libraryContent
+                .safeAreaInset(edge: .top, alignment: .leading, spacing: 0) {
+                    if !isTabRoot, !hidesTitle {
+                        Text(displayTitle ?? viewModel.library.parent.displayTitle)
+                            .font(.largeTitle)
+                            .fontWeight(.bold)
+                            .lineLimit(1)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .padding(.horizontal, viewLayout.itemSpacing)
+                            .padding(.top, viewLayout.itemSpacing)
+                            .accessibilityAddTraits(.isHeader)
+                    }
+                }
             #else
             GeometryReader { geometry in
                 let safeArea = frameForParentView[.navigationStack]?.safeAreaInsets ?? geometry.safeAreaInsets
@@ -296,4 +318,11 @@ struct PagingLibraryView<Library: PagingLibrary>: View where Library.Element: Li
         }
         #endif
     }
+}
+
+extension EnvironmentValues {
+
+    /// Hides a library's title, for screens that show their own (such as the library tabs).
+    @Entry
+    var hidesPagingLibraryTitle: Bool = false
 }

@@ -22,6 +22,8 @@ extension CustomizeSettingsView {
         private var maxNextUp
         @Default(.Customization.Home.resumeNextUp)
         private var resumeNextUp
+        @Default(.Customization.Home.combineContinueNextUp)
+        private var combineContinueNextUp
 
         @ContentBuilder
         var body: some View {
@@ -29,6 +31,7 @@ extension CustomizeSettingsView {
                 Toggle(L10n.recentlyAdded, isOn: $showRecentlyAdded)
                 Toggle(L10n.recentlyPlayed, isOn: $showRecentlyPlayed)
                 Toggle(L10n.nextUpRewatch, isOn: $resumeNextUp)
+                Toggle("Combine Continue and Next Up", isOn: $combineContinueNextUp)
 
                 StateAdapter(initialValue: false) { isNextUpDaysPresented in
                     ChevronButton {

@@ -121,6 +121,13 @@ extension UserViewLibraryElement: @MainActor LibraryElement {
             )
 
         case let .userView(item):
+            #if os(tvOS)
+            if item.snapshot.collectionType != .livetv, LibraryTabsView.supports(item.snapshot) {
+                router.route(to: .libraryTabs(library: item.snapshot), in: namespace)
+                return
+            }
+            #endif
+
             if item.snapshot.collectionType == .livetv {
                 router.route(to: .liveTV, in: namespace)
             } else {

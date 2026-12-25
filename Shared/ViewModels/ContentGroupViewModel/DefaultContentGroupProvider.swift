@@ -51,25 +51,29 @@ struct DefaultContentGroupProvider: ContentGroupProvider {
 
     @ContentGroupBuilder
     private func _makeGroups(userViews: [BaseItemDto]) -> [any ContentGroup] {
+        let combinesNextUp = Defaults[.Customization.Home.combineContinueNextUp]
+
         #if os(tvOS)
         let cinematicSelectionContentGroup = CinematicSelectionContentGroup(
-            resumeLibrary: ResumeItemsLibrary(mediaTypes: [.video]),
+            resumeLibrary: ResumeItemsLibrary(mediaTypes: [.video], includesNextUp: combinesNextUp),
             recentlyAddedLibrary: RecentlyAddedLibrary()
         )
 
         cinematicSelectionContentGroup
         #else
         PosterGroup(
-            library: ResumeItemsLibrary(mediaTypes: [.video]),
+            library: ResumeItemsLibrary(mediaTypes: [.video], includesNextUp: combinesNextUp),
             posterDisplayType: .landscape,
             posterSize: .medium,
             _viewContext: .isInResume
         )
         #endif
 
-        PosterGroup(
-            library: NextUpLibrary()
-        )
+        if !combinesNextUp {
+            PosterGroup(
+                library: NextUpLibrary()
+            )
+        }
 
         if Defaults[.Customization.Home.showRecentlyAdded] {
             #if os(tvOS)

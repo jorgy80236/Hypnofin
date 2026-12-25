@@ -220,6 +220,11 @@ extension Defaults.Keys {
                 UserKey("homeResumeNextUp", default: false)
             }
 
+            /// Show Next Up episodes in the Continue row instead of their own row.
+            static var combineContinueNextUp: Key<Bool> {
+                UserKey("homeCombineContinueNextUp", default: false)
+            }
+
             static var maxNextUp: Key<TimeInterval> {
                 UserKey(
                     "homeMaxNextUp",

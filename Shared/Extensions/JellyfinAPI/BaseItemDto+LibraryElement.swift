@@ -46,13 +46,55 @@ extension BaseItemDto: LibraryElement {
     ) {
         switch type {
         case .collectionFolder, .folder, .photoAlbum, .userView:
+            #if os(tvOS)
+            if grouping == nil, LibraryTabsView.supports(self) {
+                router.route(to: .libraryTabs(library: self), in: namespace)
+                return
+            }
+            #endif
+
             router.route(
                 to: .library(library: ItemLibrary(parent: self, filters: .default, grouping: grouping)),
                 in: namespace
             )
 
+        case .genre:
+            routeToGenre(router: router, in: namespace)
+
         default:
             router.route(to: .item(item: self), in: namespace)
+        }
+    }
+
+    /// Genres have no item page of their own: show the items in the genre.
+    @MainActor
+    private func routeToGenre(router: Router.Wrapper, in namespace: Namespace.ID) {
+        let genreName = name ?? displayTitle
+        let genre = ItemGenre(stringLiteral: genreName)
+
+        if LibraryGenreContext.isActive {
+            let library: ItemLibrary = if let parentLibrary = LibraryGenreContext.library {
+                ItemLibrary(parent: parentLibrary, filters: .init(genres: [genre]))
+            } else {
+                ItemLibrary(
+                    parent: BaseItemDto(name: genreName),
+                    filters: .init(genres: [genre]),
+                    staticFilters: .init(itemTypes: LibraryGenreContext.itemTypes)
+                )
+            }
+
+            router.route(to: .library(library: library, displayTitle: genreName), in: namespace)
+        } else {
+            router.route(
+                to: .contentGroup(
+                    provider: ItemTypeContentGroupProvider(
+                        itemTypes: [.movie, .series, .boxSet, .episode, .musicVideo, .video],
+                        parent: BaseItemDto(name: genreName),
+                        environment: .init(filters: .init(genres: [genre]))
+                    )
+                ),
+                in: namespace
+            )
         }
     }
 

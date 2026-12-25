@@ -16,6 +16,10 @@ struct FilterView: View {
     let type: ItemFilterType
     let viewModel: FilterViewModel
 
+    /// The selector keeps its own copy of the selection; bumping this rebuilds it after a reset.
+    @State
+    private var resetCount = 0
+
     @ContentBuilder
     private func selector(group: ItemFilterType.Group) -> some View {
         let source = viewModel.allFilters[keyPath: group.keyPath]
@@ -35,6 +39,7 @@ struct FilterView: View {
                 sources: source,
                 type: group.selectorType
             )
+            .id(resetCount)
         }
     }
 
@@ -59,6 +64,7 @@ struct FilterView: View {
         .topBarTrailing {
             Button(L10n.reset) {
                 viewModel.reset(filterType: type)
+                resetCount += 1
             }
             .enabled(viewModel.isFilterSelected(type: type))
         }
