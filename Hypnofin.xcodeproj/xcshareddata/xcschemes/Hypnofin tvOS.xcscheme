@@ -14,10 +14,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "5377CBF0263B596A003A4E83"
+               BlueprintIdentifier = "5358705F2669D21600D05A09"
                BuildableName = "Hypnofin.app"
-               BlueprintName = "Swiftfin iOS"
-               ReferencedContainer = "container:Swiftfin.xcodeproj">
+               BlueprintName = "Hypnofin tvOS"
+               ReferencedContainer = "container:Hypnofin.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -32,10 +32,10 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "6E22078F6D5C4A179202982B"
-               BuildableName = "Swiftfin iOS Screenshots.xctest"
-               BlueprintName = "Swiftfin iOS Screenshots"
-               ReferencedContainer = "container:Swiftfin.xcodeproj">
+               BlueprintIdentifier = "0558DEDC63B5442F9F6D7D72"
+               BuildableName = "Hypnofin tvOS Screenshots.xctest"
+               BlueprintName = "Hypnofin tvOS Screenshots"
+               ReferencedContainer = "container:Hypnofin.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -54,10 +54,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "5377CBF0263B596A003A4E83"
+            BlueprintIdentifier = "5358705F2669D21600D05A09"
             BuildableName = "Hypnofin.app"
-            BlueprintName = "Swiftfin iOS"
-            ReferencedContainer = "container:Swiftfin.xcodeproj">
+            BlueprintName = "Hypnofin tvOS"
+            ReferencedContainer = "container:Hypnofin.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -71,10 +71,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "5377CBF0263B596A003A4E83"
+            BlueprintIdentifier = "5358705F2669D21600D05A09"
             BuildableName = "Hypnofin.app"
-            BlueprintName = "Swiftfin iOS"
-            ReferencedContainer = "container:Swiftfin.xcodeproj">
+            BlueprintName = "Hypnofin tvOS"
+            ReferencedContainer = "container:Hypnofin.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

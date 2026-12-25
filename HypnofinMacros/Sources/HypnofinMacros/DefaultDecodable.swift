@@ -9,4 +9,4 @@
 /// Generates Codable conformance for types that declare a default value. Useful for
 /// types that are partially encoded, like if new properties are added over time.
 @attached(extension, names: named(CodingKeys), named(init))
-public macro DefaultDecodable() = #externalMacro(module: "SwiftfinMacrosPlugin", type: "DefaultDecodableMacro")
+public macro DefaultDecodable() = #externalMacro(module: "HypnofinMacrosPlugin", type: "DefaultDecodableMacro")

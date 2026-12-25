@@ -32,12 +32,18 @@ class PokeIntervalTimer: ObservableObject, Publisher {
         delayedWorkItem?.cancel()
 
         let newPollItem = DispatchWorkItem { [weak self] in
+            self?.delayedWorkItem = nil
             self?.delaySubject.send(())
         }
 
         delayedWorkItem = newPollItem
 
         DispatchQueue.main.asyncAfter(deadline: .now() + interval, execute: newPollItem)
+    }
+
+    /// Whether a countdown is currently running.
+    var isPending: Bool {
+        delayedWorkItem != nil
     }
 
     func stop() {

@@ -94,8 +94,8 @@
 		E18F9AFC30A0F3F4005C2EA3 /* MediaAccessibilityKit in Frameworks */ = {isa = PBXBuildFile; productRef = E18F9AFB30A0F3F4005C2EA3 /* MediaAccessibilityKit */; };
 		E19005010000000000000001 /* MPVUI in Frameworks */ = {isa = PBXBuildFile; productRef = E19005010000000000000003 /* MPVUI */; };
 		E19005010000000000000002 /* MPVUI in Frameworks */ = {isa = PBXBuildFile; productRef = E19005010000000000000004 /* MPVUI */; };
-		E19009260000000000000001 /* SwiftfinMacros in Frameworks */ = {isa = PBXBuildFile; productRef = E19009260000000000000003 /* SwiftfinMacros */; };
-		E19009260000000000000002 /* SwiftfinMacros in Frameworks */ = {isa = PBXBuildFile; productRef = E19009260000000000000004 /* SwiftfinMacros */; };
+		E19009260000000000000001 /* HypnofinMacros in Frameworks */ = {isa = PBXBuildFile; productRef = E19009260000000000000003 /* HypnofinMacros */; };
+		E19009260000000000000002 /* HypnofinMacros in Frameworks */ = {isa = PBXBuildFile; productRef = E19009260000000000000004 /* HypnofinMacros */; };
 		E19010180000000000000001 /* GoogleCastDynamic in Frameworks */ = {isa = PBXBuildFile; productRef = E19010180000000000000002 /* GoogleCastDynamic */; };
 		E19011170000000000000007 /* AsyncAlgorithms in Frameworks */ = {isa = PBXBuildFile; productRef = E19011170000000000000003 /* AsyncAlgorithms */; };
 		E19011170000000000000008 /* AsyncAlgorithms in Frameworks */ = {isa = PBXBuildFile; productRef = E19011170000000000000004 /* AsyncAlgorithms */; };
@@ -131,14 +131,14 @@
 			containerPortal = 5377CBE9263B596A003A4E83 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 5358705F2669D21600D05A09;
-			remoteInfo = "Swiftfin tvOS";
+			remoteInfo = "Hypnofin tvOS";
 		};
 		B1A9CB1D0455425FAA523F53 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 5377CBE9263B596A003A4E83 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 5377CBF0263B596A003A4E83;
-			remoteInfo = "Swiftfin iOS";
+			remoteInfo = "Hypnofin iOS";
 		};
 /* End PBXContainerItemProxy section */
 
@@ -196,8 +196,8 @@
 		7496CBB76D7A4B7E96A45862 /* CaptureDuo.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = CaptureDuo.sh; sourceTree = "<group>"; };
 		82CD1975F58E4999B9DE8365 /* WriteGitBranch.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = WriteGitBranch.sh; sourceTree = "<group>"; };
 		966A9427F8964C70A70997AB /* Profiles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Profiles.json; sourceTree = "<group>"; };
-		BF8A69DD4C0747F69061EC37 /* Swiftfin iOS Screenshots.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Swiftfin iOS Screenshots.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
-		F2CF090E1C194AED9C84DEBA /* Swiftfin tvOS Screenshots.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Swiftfin tvOS Screenshots.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		BF8A69DD4C0747F69061EC37 /* Hypnofin iOS Screenshots.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Hypnofin iOS Screenshots.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2CF090E1C194AED9C84DEBA /* Hypnofin tvOS Screenshots.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Hypnofin tvOS Screenshots.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -208,7 +208,7 @@
 				Strings/ProperNouns.swift,
 				Strings/Strings.swift,
 			);
-			target = 0558DEDC63B5442F9F6D7D72 /* Swiftfin tvOS Screenshots */;
+			target = 0558DEDC63B5442F9F6D7D72 /* Hypnofin tvOS Screenshots */;
 		};
 		3002B5F683E649EFBCF37FED /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -217,14 +217,14 @@
 				Strings/ProperNouns.swift,
 				Strings/Strings.swift,
 			);
-			target = 6E22078F6D5C4A179202982B /* Swiftfin iOS Screenshots */;
+			target = 6E22078F6D5C4A179202982B /* Hypnofin iOS Screenshots */;
 		};
 		E14561A22DFCAE51008FF700 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Resources/Info.plist,
 			);
-			target = 5377CBF0263B596A003A4E83 /* Swiftfin iOS */;
+			target = 5377CBF0263B596A003A4E83 /* Hypnofin iOS */;
 		};
 		E14565D92DFCAE6E008FF700 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -244,14 +244,14 @@
 				Views/ItemView/Components/ActionButtons/EditActionButton.swift,
 				Views/VideoPlayer/Components/Toolbar/ActionButtons/GestureLockActionButton.swift,
 			);
-			target = 5358705F2669D21600D05A09 /* Swiftfin tvOS */;
+			target = 5358705F2669D21600D05A09 /* Hypnofin tvOS */;
 		};
 		E14567272DFCAEFD008FF700 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Resources/Info.plist,
 			);
-			target = 5358705F2669D21600D05A09 /* Swiftfin tvOS */;
+			target = 5358705F2669D21600D05A09 /* Hypnofin tvOS */;
 		};
 		E1BE3EDA2FE9DAE800327990 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -259,7 +259,7 @@
 				DevelopmentTeam.xcconfig,
 				Shared.xcconfig,
 			);
-			target = 5377CBF0263B596A003A4E83 /* Swiftfin iOS */;
+			target = 5377CBF0263B596A003A4E83 /* Hypnofin iOS */;
 		};
 		E1BE3EDB2FE9DAE800327990 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -267,7 +267,7 @@
 				DevelopmentTeam.xcconfig,
 				Shared.xcconfig,
 			);
-			target = 5358705F2669D21600D05A09 /* Swiftfin tvOS */;
+			target = 5358705F2669D21600D05A09 /* Hypnofin tvOS */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -277,9 +277,9 @@
 		51949983A343481190C9A370 /* Fonts */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Fonts; sourceTree = "<group>"; };
 		60CEF4B387DC4AC28A90EA68 /* Frames */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Frames; sourceTree = "<group>"; };
 		8FED35935A4B40F4AF02F229 /* Tests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Tests; sourceTree = "<group>"; };
-		E14560852DFCAE51008FF700 /* Swiftfin */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (E14561A22DFCAE51008FF700 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = Swiftfin; sourceTree = "<group>"; };
+		E14560852DFCAE51008FF700 /* Hypnofin */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (E14561A22DFCAE51008FF700 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = Hypnofin; sourceTree = "<group>"; };
 		E14563272DFCAE6E008FF700 /* Shared */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (E14565D92DFCAE6E008FF700 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 3002B5F683E649EFBCF37FED /* PBXFileSystemSynchronizedBuildFileExceptionSet */, 24EBA6499E0C420F8E5B2D33 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = Shared; sourceTree = "<group>"; };
-		E145669F2DFCAEFD008FF700 /* Swiftfin tvOS */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (E14567272DFCAEFD008FF700 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = "Swiftfin tvOS"; sourceTree = "<group>"; };
+		E145669F2DFCAEFD008FF700 /* Hypnofin tvOS */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (E14567272DFCAEFD008FF700 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = "Hypnofin tvOS"; sourceTree = "<group>"; };
 		E1456FC82DFCB323008FF700 /* Translations */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Translations; sourceTree = "<group>"; };
 		E150B7D12DFF2E7C00DC7CF4 /* XcodeConfig */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (E1BE3EDA2FE9DAE800327990 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, E1BE3EDB2FE9DAE800327990 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = XcodeConfig; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -329,7 +329,7 @@
 				53ABFDDC267972BF00886593 /* TVServices.framework in Frameworks */,
 				62666E1F27E501DF00EC0ECD /* CoreText.framework in Frameworks */,
 				E13DD3CD27164CA7009D4DAF /* CoreStore in Frameworks */,
-				E19009260000000000000002 /* SwiftfinMacros in Frameworks */,
+				E19009260000000000000002 /* HypnofinMacros in Frameworks */,
 				E12CDBC12FFB593800828742 /* CollectionVGrid in Frameworks */,
 				E1153DD22BBB649C00424D36 /* SVGKit in Frameworks */,
 				62666E1527E501C800EC0ECD /* AVFoundation.framework in Frameworks */,
@@ -413,7 +413,7 @@
 				E1153DAC2BBA6AD200424D36 /* CollectionHStack in Frameworks */,
 				62666E0D27E501AA00EC0ECD /* QuartzCore.framework in Frameworks */,
 				E19010180000000000000001 /* GoogleCastDynamic in Frameworks */,
-				E19009260000000000000001 /* SwiftfinMacros in Frameworks */,
+				E19009260000000000000001 /* HypnofinMacros in Frameworks */,
 				E19E6E0728A0B958005C10C8 /* NukeUI in Frameworks */,
 				E134DD2C2E7F4DC300AED027 /* StatefulMacros in Frameworks */,
 				E1A76F1A2E8369A500A5F2C1 /* StatefulMacros in Frameworks */,
@@ -435,8 +435,8 @@
 		5377CBE8263B596A003A4E83 = {
 			isa = PBXGroup;
 			children = (
-				E14560852DFCAE51008FF700 /* Swiftfin */,
-				E145669F2DFCAEFD008FF700 /* Swiftfin tvOS */,
+				E14560852DFCAE51008FF700 /* Hypnofin */,
+				E145669F2DFCAEFD008FF700 /* Hypnofin tvOS */,
 				E14563272DFCAE6E008FF700 /* Shared */,
 				E1456FC82DFCB323008FF700 /* Translations */,
 				5377CBF2263B596A003A4E83 /* Products */,
@@ -451,8 +451,8 @@
 			children = (
 				5377CBF1263B596A003A4E83 /* Hypnofin.app */,
 				535870602669D21600D05A09 /* Hypnofin.app */,
-				BF8A69DD4C0747F69061EC37 /* Swiftfin iOS Screenshots.xctest */,
-				F2CF090E1C194AED9C84DEBA /* Swiftfin tvOS Screenshots.xctest */,
+				BF8A69DD4C0747F69061EC37 /* Hypnofin iOS Screenshots.xctest */,
+				F2CF090E1C194AED9C84DEBA /* Hypnofin tvOS Screenshots.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -538,9 +538,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		0558DEDC63B5442F9F6D7D72 /* Swiftfin tvOS Screenshots */ = {
+		0558DEDC63B5442F9F6D7D72 /* Hypnofin tvOS Screenshots */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 66AF863071CB4EB48FEC06CF /* Build configuration list for PBXNativeTarget "Swiftfin tvOS Screenshots" */;
+			buildConfigurationList = 66AF863071CB4EB48FEC06CF /* Build configuration list for PBXNativeTarget "Hypnofin tvOS Screenshots" */;
 			buildPhases = (
 				80256475C72144CFB335414E /* Sources */,
 				B0FE9681F9F5400AA0C7DB37 /* Frameworks */,
@@ -555,16 +555,16 @@
 				8FED35935A4B40F4AF02F229 /* Tests */,
 				E1456FC82DFCB323008FF700 /* Translations */,
 			);
-			name = "Swiftfin tvOS Screenshots";
+			name = "Hypnofin tvOS Screenshots";
 			packageProductDependencies = (
 			);
-			productName = "Swiftfin tvOS Screenshots";
-			productReference = F2CF090E1C194AED9C84DEBA /* Swiftfin tvOS Screenshots.xctest */;
+			productName = "Hypnofin tvOS Screenshots";
+			productReference = F2CF090E1C194AED9C84DEBA /* Hypnofin tvOS Screenshots.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
-		5358705F2669D21600D05A09 /* Swiftfin tvOS */ = {
+		5358705F2669D21600D05A09 /* Hypnofin tvOS */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 535870712669D21700D05A09 /* Build configuration list for PBXNativeTarget "Swiftfin tvOS" */;
+			buildConfigurationList = 535870712669D21700D05A09 /* Build configuration list for PBXNativeTarget "Hypnofin tvOS" */;
 			buildPhases = (
 				6286F0A3271C0ABA00C40ED5 /* Generate Strings */,
 				BD83D7852B55EEB600652C24 /* Run SwiftFormat */,
@@ -580,11 +580,11 @@
 			);
 			fileSystemSynchronizedGroups = (
 				E14563272DFCAE6E008FF700 /* Shared */,
-				E145669F2DFCAEFD008FF700 /* Swiftfin tvOS */,
+				E145669F2DFCAEFD008FF700 /* Hypnofin tvOS */,
 				E1456FC82DFCB323008FF700 /* Translations */,
 				E150B7D12DFF2E7C00DC7CF4 /* XcodeConfig */,
 			);
-			name = "Swiftfin tvOS";
+			name = "Hypnofin tvOS";
 			packageProductDependencies = (
 				E19011170000000000000004 /* AsyncAlgorithms */,
 				E19011170000000000000006 /* PerceptionCore */,
@@ -600,7 +600,7 @@
 				E1B5F7A829577BCE004B26CF /* PulseLogHandler */,
 				E1B5F7AA29577BCE004B26CF /* PulseUI */,
 				E1B5F7AC29577BDD004B26CF /* OrderedCollections */,
-				E19009260000000000000004 /* SwiftfinMacros */,
+				E19009260000000000000004 /* HypnofinMacros */,
 				E1392FEC2BA218A80034110D /* SwiftUIIntrospect */,
 				E1153DD12BBB649C00424D36 /* SVGKit */,
 				E19D41B12BF2BFA50082B8B2 /* KeychainSwift */,
@@ -619,9 +619,9 @@
 			productReference = 535870602669D21600D05A09 /* Hypnofin.app */;
 			productType = "com.apple.product-type.application";
 		};
-		5377CBF0263B596A003A4E83 /* Swiftfin iOS */ = {
+		5377CBF0263B596A003A4E83 /* Hypnofin iOS */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5377CC1B263B596B003A4E83 /* Build configuration list for PBXNativeTarget "Swiftfin iOS" */;
+			buildConfigurationList = 5377CC1B263B596B003A4E83 /* Build configuration list for PBXNativeTarget "Hypnofin iOS" */;
 			buildPhases = (
 				6286F09E271C093000C40ED5 /* Generate Strings */,
 				BD0BA2282AD64BB200306A8D /* Run SwiftFormat */,
@@ -636,12 +636,12 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				E14560852DFCAE51008FF700 /* Swiftfin */,
+				E14560852DFCAE51008FF700 /* Hypnofin */,
 				E14563272DFCAE6E008FF700 /* Shared */,
 				E1456FC82DFCB323008FF700 /* Translations */,
 				E150B7D12DFF2E7C00DC7CF4 /* XcodeConfig */,
 			);
-			name = "Swiftfin iOS";
+			name = "Hypnofin iOS";
 			packageProductDependencies = (
 				E19011170000000000000003 /* AsyncAlgorithms */,
 				E19011170000000000000005 /* PerceptionCore */,
@@ -660,7 +660,7 @@
 				E1523F812B132C350062821A /* CollectionHStack */,
 				E114DB322B1944FA00B75FB3 /* CollectionVGrid */,
 				E19010180000000000000002 /* GoogleCastDynamic */,
-				E19009260000000000000003 /* SwiftfinMacros */,
+				E19009260000000000000003 /* HypnofinMacros */,
 				E113A2A62B5A178D009CAAAA /* CollectionHStack */,
 				E113A2A92B5A179A009CAAAA /* CollectionVGrid */,
 				E15EFA832BA167350080E926 /* CollectionHStack */,
@@ -702,9 +702,9 @@
 			productReference = 5377CBF1263B596A003A4E83 /* Hypnofin.app */;
 			productType = "com.apple.product-type.application";
 		};
-		6E22078F6D5C4A179202982B /* Swiftfin iOS Screenshots */ = {
+		6E22078F6D5C4A179202982B /* Hypnofin iOS Screenshots */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A121E9D699D347CEB0DE5BCE /* Build configuration list for PBXNativeTarget "Swiftfin iOS Screenshots" */;
+			buildConfigurationList = A121E9D699D347CEB0DE5BCE /* Build configuration list for PBXNativeTarget "Hypnofin iOS Screenshots" */;
 			buildPhases = (
 				3A505C17FE334BE08653ED72 /* Sources */,
 				4E7E46CF53864DC38CC91D86 /* Frameworks */,
@@ -719,11 +719,11 @@
 				8FED35935A4B40F4AF02F229 /* Tests */,
 				E1456FC82DFCB323008FF700 /* Translations */,
 			);
-			name = "Swiftfin iOS Screenshots";
+			name = "Hypnofin iOS Screenshots";
 			packageProductDependencies = (
 			);
-			productName = "Swiftfin iOS Screenshots";
-			productReference = BF8A69DD4C0747F69061EC37 /* Swiftfin iOS Screenshots.xctest */;
+			productName = "Hypnofin iOS Screenshots";
+			productReference = BF8A69DD4C0747F69061EC37 /* Hypnofin iOS Screenshots.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -755,7 +755,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 5377CBEC263B596A003A4E83 /* Build configuration list for PBXProject "Swiftfin" */;
+			buildConfigurationList = 5377CBEC263B596A003A4E83 /* Build configuration list for PBXProject "Hypnofin" */;
 			compatibilityVersion = "Xcode 9.3";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -836,7 +836,7 @@
 				E19DDEC52948EF9900954E10 /* XCRemoteSwiftPackageReference "swift-collections" */,
 				E1DC9812296DC06200982F06 /* XCRemoteSwiftPackageReference "PulseLogHandler" */,
 				E19010180000000000000003 /* XCRemoteSwiftPackageReference "google-cast-ios-sdk" */,
-				E19009260000000000000005 /* XCLocalSwiftPackageReference "SwiftfinMacros" */,
+				E19009260000000000000005 /* XCLocalSwiftPackageReference "HypnofinMacros" */,
 				E1153DCE2BBB634F00424D36 /* XCRemoteSwiftPackageReference "SVGKit" */,
 				E145EB492BE16849003BF6F3 /* XCRemoteSwiftPackageReference "keychain-swift" */,
 				E14EA1632BF70A8E00DE757A /* XCRemoteSwiftPackageReference "Mantis" */,
@@ -855,10 +855,10 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				5377CBF0263B596A003A4E83 /* Swiftfin iOS */,
-				5358705F2669D21600D05A09 /* Swiftfin tvOS */,
-				6E22078F6D5C4A179202982B /* Swiftfin iOS Screenshots */,
-				0558DEDC63B5442F9F6D7D72 /* Swiftfin tvOS Screenshots */,
+				5377CBF0263B596A003A4E83 /* Hypnofin iOS */,
+				5358705F2669D21600D05A09 /* Hypnofin tvOS */,
+				6E22078F6D5C4A179202982B /* Hypnofin iOS Screenshots */,
+				0558DEDC63B5442F9F6D7D72 /* Hypnofin tvOS Screenshots */,
 			);
 		};
 /* End PBXProject section */
@@ -1083,12 +1083,12 @@
 /* Begin PBXTargetDependency section */
 		212FC831856C41CB849A8ED0 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 5377CBF0263B596A003A4E83 /* Swiftfin iOS */;
+			target = 5377CBF0263B596A003A4E83 /* Hypnofin iOS */;
 			targetProxy = B1A9CB1D0455425FAA523F53 /* PBXContainerItemProxy */;
 		};
 		521D8C87A8BF490C947EBA92 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 5358705F2669D21600D05A09 /* Swiftfin tvOS */;
+			target = 5358705F2669D21600D05A09 /* Hypnofin tvOS */;
 			targetProxy = A3E97409F5234DF78141CDE0 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -1101,13 +1101,13 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = org.jellyfin.swiftfin.screenshots;
+				PRODUCT_BUNDLE_IDENTIFIER = org.jellyfin.hypnofin.screenshots;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = appletvos;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 3;
-				TEST_TARGET_NAME = "Swiftfin tvOS";
+				TEST_TARGET_NAME = "Hypnofin tvOS";
 				TVOS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Release;
@@ -1127,7 +1127,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
-				INFOPLIST_FILE = "Swiftfin tvOS/Resources/Info.plist";
+				INFOPLIST_FILE = "Hypnofin tvOS/Resources/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1158,7 +1158,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
-				INFOPLIST_FILE = "Swiftfin tvOS/Resources/Info.plist";
+				INFOPLIST_FILE = "Hypnofin tvOS/Resources/Info.plist";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -1311,7 +1311,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-dark-blue";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
-				CODE_SIGN_ENTITLEMENTS = Swiftfin/Resources/Swiftfin.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Hypnofin/Resources/Hypnofin.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -1323,7 +1323,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				EXCLUDED_ARCHS = "";
 				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
-				INFOPLIST_FILE = Swiftfin/Resources/Info.plist;
+				INFOPLIST_FILE = Hypnofin/Resources/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
 				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1350,7 +1350,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-dark-blue";
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "";
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
-				CODE_SIGN_ENTITLEMENTS = Swiftfin/Resources/Swiftfin.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Hypnofin/Resources/Hypnofin.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -1363,7 +1363,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				EXCLUDED_ARCHS = "";
 				FRAMEWORK_SEARCH_PATHS = "$(inherited)";
-				INFOPLIST_FILE = Swiftfin/Resources/Info.plist;
+				INFOPLIST_FILE = Hypnofin/Resources/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.entertainment";
 				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1372,7 +1372,7 @@
 				);
 				MARKETING_VERSION = 1.0;
 				OTHER_CFLAGS = "";
-				PRODUCT_BUNDLE_IDENTIFIER = org.jellyfin.swiftfin;
+				PRODUCT_BUNDLE_IDENTIFIER = org.jellyfin.hypnofin;
 				PRODUCT_NAME = Hypnofin;
 				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTS_MACCATALYST = NO;
@@ -1391,13 +1391,13 @@
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
-				PRODUCT_BUNDLE_IDENTIFIER = org.jellyfin.swiftfin.screenshots;
+				PRODUCT_BUNDLE_IDENTIFIER = org.jellyfin.hypnofin.screenshots;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = "Swiftfin iOS";
+				TEST_TARGET_NAME = "Hypnofin iOS";
 			};
 			name = Release;
 		};
@@ -1408,14 +1408,14 @@
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = org.jellyfin.swiftfin.screenshots;
+				PRODUCT_BUNDLE_IDENTIFIER = org.jellyfin.hypnofin.screenshots;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = appletvos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = 3;
-				TEST_TARGET_NAME = "Swiftfin tvOS";
+				TEST_TARGET_NAME = "Hypnofin tvOS";
 				TVOS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Debug;
@@ -1428,21 +1428,21 @@
 				CODE_SIGN_STYLE = Automatic;
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.6;
-				PRODUCT_BUNDLE_IDENTIFIER = org.jellyfin.swiftfin.screenshots;
+				PRODUCT_BUNDLE_IDENTIFIER = org.jellyfin.hypnofin.screenshots;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = "Swiftfin iOS";
+				TEST_TARGET_NAME = "Hypnofin iOS";
 			};
 			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		535870712669D21700D05A09 /* Build configuration list for PBXNativeTarget "Swiftfin tvOS" */ = {
+		535870712669D21700D05A09 /* Build configuration list for PBXNativeTarget "Hypnofin tvOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				535870722669D21700D05A09 /* Debug */,
@@ -1451,7 +1451,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5377CBEC263B596A003A4E83 /* Build configuration list for PBXProject "Swiftfin" */ = {
+		5377CBEC263B596A003A4E83 /* Build configuration list for PBXProject "Hypnofin" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5377CC19263B596B003A4E83 /* Debug */,
@@ -1460,7 +1460,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5377CC1B263B596B003A4E83 /* Build configuration list for PBXNativeTarget "Swiftfin iOS" */ = {
+		5377CC1B263B596B003A4E83 /* Build configuration list for PBXNativeTarget "Hypnofin iOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5377CC1C263B596B003A4E83 /* Debug */,
@@ -1469,7 +1469,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		66AF863071CB4EB48FEC06CF /* Build configuration list for PBXNativeTarget "Swiftfin tvOS Screenshots" */ = {
+		66AF863071CB4EB48FEC06CF /* Build configuration list for PBXNativeTarget "Hypnofin tvOS Screenshots" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A226934AD0D944289BDDD7AA /* Debug */,
@@ -1478,7 +1478,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A121E9D699D347CEB0DE5BCE /* Build configuration list for PBXNativeTarget "Swiftfin iOS Screenshots" */ = {
+		A121E9D699D347CEB0DE5BCE /* Build configuration list for PBXNativeTarget "Hypnofin iOS Screenshots" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A2525D94DF2C452889218492 /* Debug */,
@@ -1490,9 +1490,9 @@
 /* End XCConfigurationList section */
 
 /* Begin XCLocalSwiftPackageReference section */
-		E19009260000000000000005 /* XCLocalSwiftPackageReference "SwiftfinMacros" */ = {
+		E19009260000000000000005 /* XCLocalSwiftPackageReference "HypnofinMacros" */ = {
 			isa = XCLocalSwiftPackageReference;
-			relativePath = SwiftfinMacros;
+			relativePath = HypnofinMacros;
 		};
 /* End XCLocalSwiftPackageReference section */
 
@@ -1999,15 +1999,15 @@
 			package = E19005010000000000000005 /* XCRemoteSwiftPackageReference "MPVUI" */;
 			productName = MPVUI;
 		};
-		E19009260000000000000003 /* SwiftfinMacros */ = {
+		E19009260000000000000003 /* HypnofinMacros */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = E19009260000000000000005 /* XCLocalSwiftPackageReference "SwiftfinMacros" */;
-			productName = SwiftfinMacros;
+			package = E19009260000000000000005 /* XCLocalSwiftPackageReference "HypnofinMacros" */;
+			productName = HypnofinMacros;
 		};
-		E19009260000000000000004 /* SwiftfinMacros */ = {
+		E19009260000000000000004 /* HypnofinMacros */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = E19009260000000000000005 /* XCLocalSwiftPackageReference "SwiftfinMacros" */;
-			productName = SwiftfinMacros;
+			package = E19009260000000000000005 /* XCLocalSwiftPackageReference "HypnofinMacros" */;
+			productName = HypnofinMacros;
 		};
 		E19010180000000000000002 /* GoogleCastDynamic */ = {
 			isa = XCSwiftPackageProductDependency;

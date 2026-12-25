@@ -4,32 +4,32 @@ import CompilerPluginSupport
 import PackageDescription
 
 let package = Package(
-    name: "SwiftfinMacros",
+    name: "HypnofinMacros",
     platforms: [
         .iOS(.v16),
         .tvOS(.v16),
         .macOS(.v13),
     ],
     products: [
-        .library(name: "SwiftfinMacros", targets: ["SwiftfinMacros"]),
+        .library(name: "HypnofinMacros", targets: ["HypnofinMacros"]),
     ],
     dependencies: [
         .package(url: "https://github.com/swiftlang/swift-syntax", from: "600.0.1"),
     ],
     targets: [
         .macro(
-            name: "SwiftfinMacrosPlugin",
+            name: "HypnofinMacrosPlugin",
             dependencies: [
                 .product(name: "SwiftSyntaxMacros", package: "swift-syntax"),
                 .product(name: "SwiftCompilerPlugin", package: "swift-syntax"),
             ]
         ),
-        .target(name: "SwiftfinMacros", dependencies: ["SwiftfinMacrosPlugin"]),
+        .target(name: "HypnofinMacros", dependencies: ["HypnofinMacrosPlugin"]),
         .testTarget(
-            name: "SwiftfinMacrosTests",
+            name: "HypnofinMacrosTests",
             dependencies: [
-                "SwiftfinMacros",
-                "SwiftfinMacrosPlugin",
+                "HypnofinMacros",
+                "HypnofinMacrosPlugin",
                 .product(name: "SwiftSyntaxMacroExpansion", package: "swift-syntax"),
                 .product(name: "SwiftSyntaxMacrosGenericTestSupport", package: "swift-syntax"),
             ]

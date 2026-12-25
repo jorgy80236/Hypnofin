@@ -1297,6 +1297,9 @@ extension VideoPlayer {
             if viewState.presentation == .hidden {
                 if mediaSession.playbackRequestStatus == .paused {
                     mediaSession.setPlaybackRequestStatus(status: .playing)
+                } else {
+                    // Pause right away; pausing reveals the controls.
+                    mediaSession.setPlaybackRequestStatus(status: .paused)
                 }
 
                 viewState.showControls()

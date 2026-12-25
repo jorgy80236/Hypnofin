@@ -454,7 +454,7 @@ extension VideoPlayer {
                     }
                     #endif
 
-                    self.refreshAutoDismiss()
+                    self.softRefreshAutoDismiss()
                 }
                 .store(in: &cancellables)
 
@@ -521,13 +521,11 @@ extension VideoPlayer {
                 for await activity in activities {
                     guard !Task.isCancelled else { return }
                     guard activity == (mediaSession?.activity, mediaSession?.canSeek == true),
-                          let currentActivity = activity.0,
-                          previousActivity != (
-                              currentActivity,
-                              activity.1
-                          ) else { continue }
+                          previousActivity != activity else { continue }
 
-                    previousActivity = (currentActivity, activity.1)
+                    // Also react when the activity clears, so the auto-hide
+                    // countdown restarts once loading or buffering ends.
+                    previousActivity = activity
                     self?.playbackActivityDidChange(canSeek: activity.1)
                 }
             }
@@ -700,10 +698,18 @@ extension VideoPlayer {
         private var autoDismissInterval: TimeInterval {
             #if os(tvOS)
             // Short interval for progress only
-            presentation == .progress ? 2 : 10
+            presentation == .progress ? 2 : 5
             #else
             5
             #endif
+        }
+
+        /// Starts the countdown if it isn't running, but never restarts one that is.
+        /// Used for background events (such as focus updates) that aren't user input.
+        func softRefreshAutoDismiss() {
+            guard canAutoDismiss, !timer.isPending else { return }
+
+            timer.poke(interval: autoDismissInterval)
         }
 
         func refreshAutoDismiss() {

@@ -10,4 +10,4 @@
 /// Cases use sequential bit positions unless given explicit values.
 @attached(member, names: named(RawValue), named(rawValue), named(init), arbitrary)
 @attached(extension, conformances: Swift.OptionSet)
-public macro OptionSet<RawValue: FixedWidthInteger>() = #externalMacro(module: "SwiftfinMacrosPlugin", type: "OptionSetMacro")
+public macro OptionSet<RawValue: FixedWidthInteger>() = #externalMacro(module: "HypnofinMacrosPlugin", type: "OptionSetMacro")

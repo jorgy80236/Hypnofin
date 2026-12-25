@@ -10,7 +10,7 @@ import SwiftCompilerPlugin
 import SwiftSyntaxMacros
 
 @main
-struct SwiftfinMacrosPlugin: CompilerPlugin {
+struct HypnofinMacrosPlugin: CompilerPlugin {
 
     let providingMacros: [Macro.Type] = [DefaultDecodableMacro.self, OptionSetMacro.self]
 }

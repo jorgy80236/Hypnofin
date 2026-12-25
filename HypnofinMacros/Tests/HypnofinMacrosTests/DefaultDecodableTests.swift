@@ -7,7 +7,7 @@
 //
 
 import Foundation
-import SwiftfinMacros
+import HypnofinMacros
 import Testing
 
 private protocol ConfigurationStorage: Codable {}

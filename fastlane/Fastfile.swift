@@ -88,8 +88,8 @@ class Fastfile: LaneFile {
         let device: String
     }
 
-    private let bundleIdentifier = "org.jellyfin.swiftfin"
-    private let xcodeProject = "Swiftfin.xcodeproj"
+    private let bundleIdentifier = "org.jellyfin.hypnofin"
+    private let xcodeProject = "Hypnofin.xcodeproj"
     private let sourcePackagesPath = "build/SourcePackages"
 
     private var statusBarTime: String {
@@ -367,8 +367,8 @@ class Fastfile: LaneFile {
         for (runtime, profile, device) in destinations {
             let captureDirectory = root.appendingPathComponent("build/Screenshots/Capture/\(profile)")
             let outputDirectory = tools.appendingPathComponent("Output/\(profile)")
-            let scheme = runtime.platform == "tvOS" ? "Swiftfin tvOS" : "Swiftfin"
-            let testTarget = "Swiftfin \(runtime.platform) Screenshots"
+            let scheme = runtime.platform == "tvOS" ? "Hypnofin tvOS" : "Hypnofin"
+            let testTarget = "Hypnofin \(runtime.platform) Screenshots"
             let isDuo = profile == "iPhoneDuo"
             let duo = Process()
 

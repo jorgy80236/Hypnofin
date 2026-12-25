@@ -7,7 +7,7 @@
 //
 
 import Foundation
-import SwiftfinMacros
+import HypnofinMacros
 import Testing
 
 @OptionSet<Int>
@@ -47,7 +47,7 @@ public struct SparseOptions: Sendable {
     }
 }
 
-@SwiftfinMacros.OptionSet<Swift.Int>
+@HypnofinMacros.OptionSet<Swift.Int>
 private struct ExplicitConformance: Swift.OptionSet {
 
     private enum Options: Int {

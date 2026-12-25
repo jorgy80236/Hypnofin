@@ -92,7 +92,7 @@ enum DeviceType: String, Displayable, Codable, CaseIterable {
             self = .android
 
         // Apple devices: iOS, tvOS, iPadOS, Hypnofin, or Infuse
-        case let str where str.range(of: #"ios|tvos|ipados|swiftfin|hypnofin|infuse"#, options: .regularExpression) != nil:
+        case let str where str.range(of: #"ios|tvos|ipados|hypnofin|hypnofin|infuse"#, options: .regularExpression) != nil:
             self = .apple
 
         // Finamp

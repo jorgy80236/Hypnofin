@@ -92,7 +92,12 @@ extension VideoPlayer.PlaybackControls.Toolbar {
 
         private var _titleSubtitle: (title: String, subtitle: String?) {
             if item.type == .episode, let parentTitle = item.parentTitle {
-                return (title: parentTitle, subtitle: item.seasonEpisodeLabel)
+                let episodeLine = [item.seasonEpisodeLabel, item.displayTitle]
+                    .compactMap(\.self)
+                    .filter { !$0.isEmpty }
+                    .joined(separator: " · ")
+
+                return (title: parentTitle, subtitle: episodeLine.isEmpty ? nil : episodeLine)
             }
 
             return (title: item.displayTitle, subtitle: nil)
@@ -126,15 +131,15 @@ extension VideoPlayer.PlaybackControls.Toolbar {
         @ContentBuilder
         var largeView: some View {
             VStack(alignment: .leading) {
+                Text(_titleSubtitle.title)
+                    .font(.title2)
+                    .fontWeight(.semibold)
+
                 if let subtitle = _titleSubtitle.subtitle {
                     Text(subtitle)
                         .font(.callout)
                         .fontWeight(.medium)
                 }
-
-                Text(_titleSubtitle.title)
-                    .font(.title2)
-                    .fontWeight(.semibold)
             }
             .lineLimit(1)
         }
