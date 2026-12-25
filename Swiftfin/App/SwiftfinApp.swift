@@ -10,7 +10,7 @@ import SwiftUI
 import UIKit
 
 @main
-struct SwiftfinApp: App {
+struct HypnofinApp: App {
 
     init() {
         Self.configure()
@@ -21,7 +21,7 @@ struct SwiftfinApp: App {
         UITabBar.appearance().scrollEdgeAppearance = UITabBarAppearance(idiom: .unspecified)
 
         Task {
-            await SwiftfinSpotlight.addSwiftfinToSpotlight()
+            await HypnofinSpotlight.addHypnofinToSpotlight()
         }
     }
 

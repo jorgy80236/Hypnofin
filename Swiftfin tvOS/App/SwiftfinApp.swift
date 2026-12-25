@@ -9,7 +9,7 @@
 import SwiftUI
 
 @main
-struct SwiftfinApp: App {
+struct HypnofinApp: App {
 
     init() {
         Self.configure()

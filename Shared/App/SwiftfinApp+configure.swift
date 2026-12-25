@@ -13,7 +13,7 @@ import Nuke
 import PulseLogHandler
 import UIKit
 
-extension SwiftfinApp {
+extension HypnofinApp {
 
     static func configure() {
         // Logging
@@ -22,7 +22,7 @@ extension SwiftfinApp {
             //       - default info, boolean to go down to trace
             let handlers: [any LogHandler] = [PersistentLogHandler(label: label)]
                 #if DEBUG
-                    .appending(SwiftfinConsoleHandler())
+                    .appending(HypnofinConsoleHandler())
                 #endif
 
             var multiplexHandler = MultiplexLogHandler(handlers)
@@ -32,8 +32,8 @@ extension SwiftfinApp {
 
         // CoreStore
 
-        CoreStoreDefaults.dataStack = SwiftfinStore.dataStack
-        CoreStoreDefaults.logger = SwiftfinCorestoreLogger()
+        CoreStoreDefaults.dataStack = HypnofinStore.dataStack
+        CoreStoreDefaults.logger = HypnofinCorestoreLogger()
 
         // Nuke
 
@@ -46,6 +46,6 @@ extension SwiftfinApp {
             return mimeType.contains("svg") ? ImageDecoders.Empty() : nil
         }
 
-        ImagePipeline.shared = .Swiftfin.posters
+        ImagePipeline.shared = .Hypnofin.posters
     }
 }

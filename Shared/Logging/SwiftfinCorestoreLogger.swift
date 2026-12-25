@@ -9,9 +9,9 @@
 import CoreStore
 import Logging
 
-struct SwiftfinCorestoreLogger: CoreStoreLogger {
+struct HypnofinCorestoreLogger: CoreStoreLogger {
 
-    private let logger = Logger.swiftfin()
+    private let logger = Logger.hypnofin()
 
     func log(
         error: CoreStoreError,

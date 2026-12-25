@@ -12,7 +12,7 @@ import Foundation
 import JellyfinAPI
 import Pulse
 
-extension SwiftfinStore.State {
+extension HypnofinStore.State {
 
     struct Server: Hashable, Identifiable, Codable {
 
@@ -28,9 +28,9 @@ extension SwiftfinStore.State {
         ///         have a user access token.
         var client: JellyfinClient {
             JellyfinClient(
-                configuration: .swiftfinConfiguration(url: effectiveServerURL),
-                sessionConfiguration: .swiftfin,
-                sessionDelegate: URLSessionProxyDelegate(logger: NetworkLogger.swiftfin())
+                configuration: .hypnofinConfiguration(url: effectiveServerURL),
+                sessionConfiguration: .hypnofin,
+                sessionDelegate: URLSessionProxyDelegate(logger: NetworkLogger.hypnofin())
             )
         }
     }

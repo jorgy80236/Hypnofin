@@ -70,8 +70,8 @@ final class SQLObservable<Value: Storable>: ObservableObject, _StoredValueObserv
         let clause = From<AnyStoredData>()
             .where(ownerFilter && keyFilter && fieldFilter)
 
-        if let values = try? SwiftfinStore.dataStack.fetchAll(clause), let first = values.first {
-            let publisher = first.asPublisher(in: SwiftfinStore.dataStack)
+        if let values = try? HypnofinStore.dataStack.fetchAll(clause), let first = values.first {
+            let publisher = first.asPublisher(in: HypnofinStore.dataStack)
 
             publisher.addObserver(self) { [weak self] objectPublisher in
                 guard self?.shouldListenToPublish == true, let data = objectPublisher.object?.data else { return }
@@ -98,7 +98,7 @@ final class SQLObservable<Value: Storable>: ObservableObject, _StoredValueObserv
                     key: key.name
                 )
             } catch {
-                Logger.swiftfin().error("Unable to store and create publisher for: \(key)")
+                Logger.hypnofin().error("Unable to store and create publisher for: \(key)")
 
                 return nil
             }

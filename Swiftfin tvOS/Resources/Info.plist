@@ -23,7 +23,7 @@
 			<string>Editor</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>swiftfin</string>
+				<string>hypnofin</string>
 				<string>jellyfin</string>
 			</array>
 		</dict>

@@ -11,12 +11,12 @@ import Logging
 
 extension Logger {
 
-    static func swiftfin() -> Logger {
-        Logger(label: "org.jellyfin.swiftfin")
+    static func hypnofin() -> Logger {
+        Logger(label: "org.jellyfin.hypnofin")
     }
 }
 
-struct SwiftfinConsoleHandler: LogHandler {
+struct HypnofinConsoleHandler: LogHandler {
 
     var logLevel: Logger.Level = .trace
     var metadata: Logger.Metadata = [:]

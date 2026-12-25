@@ -30,7 +30,7 @@ enum MediaPlayerItemResolver {
             initialItem = channel
         }
 
-        let logger = Logger.swiftfin()
+        let logger = Logger.hypnofin()
 
         guard let itemID = initialItem.id else {
             logger.critical("No item ID!")

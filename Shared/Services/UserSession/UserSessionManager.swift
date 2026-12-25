@@ -74,7 +74,7 @@ final class UserSessionManager: ObservableObject {
 
     var cancellables = Set<AnyCancellable>()
 
-    let logger = Logger.swiftfin()
+    let logger = Logger.hypnofin()
 
     @Injected(\.mediaPlayerManager)
     private(set) var mediaPlayerManager

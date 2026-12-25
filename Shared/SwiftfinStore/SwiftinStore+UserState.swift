@@ -13,7 +13,7 @@ import JellyfinAPI
 import KeychainSwift
 import UIKit
 
-extension SwiftfinStore.State {
+extension HypnofinStore.State {
 
     struct User: Hashable, Identifiable, Codable {
 

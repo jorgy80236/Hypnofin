@@ -49,7 +49,7 @@ extension StoredValues.Keys {
 
         static var servers: Key<[ServerState]> {
             ServerKey(
-                ownerID: "swiftfinApp",
+                ownerID: "hypnofinApp",
                 field: "servers",
                 storage: .sql,
                 default: []

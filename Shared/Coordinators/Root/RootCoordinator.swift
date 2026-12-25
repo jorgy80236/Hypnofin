@@ -47,7 +47,7 @@ final class RootCoordinator: ObservableObject {
         started = true
 
         do {
-            try await SwiftfinStore.setupDataStack()
+            try await HypnofinStore.setupDataStack()
         } catch {
             throw AppStartupError.dataStack(error)
         }

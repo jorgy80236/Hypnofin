@@ -33,7 +33,7 @@ struct RemoteImageDetailView: View {
                     .failure {
                         Image(systemName: "questionmark")
                     }
-                    .pipeline(.Swiftfin.other)
+                    .pipeline(.Hypnofin.other)
             }
             .scaledToFit()
             .frame(maxHeight: 300)

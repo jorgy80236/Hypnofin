@@ -25,7 +25,7 @@ struct SettingsBarButton: View {
                     source: userSession.userData.profileImageSource(
                         client: userSession.client
                     ),
-                    pipeline: .Swiftfin.local
+                    pipeline: .Hypnofin.local
                 )
             }
         }

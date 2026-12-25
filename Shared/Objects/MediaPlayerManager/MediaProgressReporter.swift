@@ -20,7 +20,7 @@ final class MediaProgressReporter {
     private let reportQueue: MediaPlaybackReportQueue
 
     private var item: MediaPlayerItem?
-    private let logger = Logger.swiftfin()
+    private let logger = Logger.hypnofin()
     weak var mediaSession: MediaSession?
     private var pendingProgressID: UUID?
     private let timer = PokeIntervalTimer()

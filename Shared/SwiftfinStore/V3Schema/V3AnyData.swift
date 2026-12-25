@@ -9,7 +9,7 @@
 import CoreStore
 import Foundation
 
-extension SwiftfinStore.V3 {
+extension HypnofinStore.V3 {
 
     /// Used to store arbitrary data with a `name` and `ownerID`.
     ///

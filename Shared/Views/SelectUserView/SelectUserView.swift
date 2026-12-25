@@ -162,7 +162,7 @@ struct SelectUserView: View {
         if selectUserUseSplashscreen, sources.isNotEmpty {
             GeometryReader { geometry in
                 ImageView(sources.shuffled())
-                    .pipeline(.Swiftfin.local)
+                    .pipeline(.Hypnofin.local)
                     .image { image in
                         image.scaledToFill()
                     }

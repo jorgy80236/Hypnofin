@@ -26,7 +26,7 @@ extension PluginsView {
                     type: .landscape,
                     size: .extraSmall
                 )
-                .pipeline(.Swiftfin.other)
+                .pipeline(.Hypnofin.other)
                 .subtleShadow()
                 .frame(width: 110, height: 110 / 1.77)
             } content: {

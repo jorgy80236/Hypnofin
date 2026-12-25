@@ -9,20 +9,20 @@
 import CoreSpotlight
 import Foundation
 
-enum SwiftfinSpotlight {
+enum HypnofinSpotlight {
 
     @concurrent
-    static func addSwiftfinToSpotlight() async {
+    static func addHypnofinToSpotlight() async {
         let attributeSet = CSSearchableItemAttributeSet(contentType: UTType.application)
         attributeSet.title = L10n.jellyfin
 
         let searchableItem = CSSearchableItem(
-            uniqueIdentifier: "org.jellyfin.swiftfin",
+            uniqueIdentifier: "org.jellyfin.hypnofin",
             domainIdentifier: nil,
             attributeSet: attributeSet
         )
 
-        let mainIndex = CSSearchableIndex(name: "SwiftfinAppIndex")
+        let mainIndex = CSSearchableIndex(name: "HypnofinAppIndex")
         try? await mainIndex.indexSearchableItems([searchableItem])
     }
 }

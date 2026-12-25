@@ -226,7 +226,7 @@ struct ItemImagesView: View {
                     .failure {
                         Image(systemName: "photo")
                     }
-                    .pipeline(.Swiftfin.other)
+                    .pipeline(.Hypnofin.other)
                 }
                 .posterStyle(posterType)
                 .subtleShadow()

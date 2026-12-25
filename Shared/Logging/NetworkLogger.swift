@@ -10,11 +10,11 @@ import Foundation
 import JellyfinAPI
 import Pulse
 
-private let redactedMessage = "<Redacted by Swiftfin>"
+private let redactedMessage = "<Redacted by Hypnofin>"
 
 extension NetworkLogger {
 
-    static func swiftfin() -> NetworkLogger {
+    static func hypnofin() -> NetworkLogger {
         var configuration = NetworkLogger.Configuration()
 
         configuration.willHandleEvent = { event -> LoggerStore.Event? in

@@ -49,7 +49,7 @@ final class ConnectToServerViewModel {
         case initial
     }
 
-    let logger = Logger.swiftfin()
+    let logger = Logger.hypnofin()
 
     private(set) var localServers: OrderedSet<ServerState> = []
 
@@ -72,8 +72,8 @@ final class ConnectToServerViewModel {
         }
 
         let client = JellyfinClient(
-            configuration: .swiftfinConfiguration(url: url),
-            sessionDelegate: URLSessionProxyDelegate(logger: NetworkLogger.swiftfin())
+            configuration: .hypnofinConfiguration(url: url),
+            sessionDelegate: URLSessionProxyDelegate(logger: NetworkLogger.hypnofin())
         )
 
         let response = try await client.send(Paths.getPublicSystemInfo)

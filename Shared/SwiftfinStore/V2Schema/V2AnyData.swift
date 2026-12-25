@@ -13,7 +13,7 @@ import FactoryKit
 import Foundation
 import SwiftUI
 
-extension SwiftfinStore.V2 {
+extension HypnofinStore.V2 {
 
     /// Used to store arbitrary data with a `name` and `ownerID`.
     ///
