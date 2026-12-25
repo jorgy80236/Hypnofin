@@ -120,6 +120,10 @@ struct VideoPlayer: View {
         .trackingFrame(for: .layoutContainer)
         .supportedOrientations(.all)
         .ignoresSafeArea()
+        #if os(tvOS)
+        // Placed after ignoresSafeArea so it lines up with the clock on other screens.
+        .clockOverlay(isVisible: mediaSession.playbackRequestStatus == .paused)
+        #endif
         .persistentSystemOverlays(.hidden)
         .toolbar(.hidden, for: .navigationBar)
     }

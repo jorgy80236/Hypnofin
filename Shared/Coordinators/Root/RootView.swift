@@ -51,6 +51,7 @@ private struct RootContainerModifier: ViewModifier {
             content
                 .modifier(LocalUserAuthenticationModifier())
                 .modifier(OverlayToastModifier())
+                .clockOverlay()
             #endif
         }
         .modifier(ThemePreferencesModifier())

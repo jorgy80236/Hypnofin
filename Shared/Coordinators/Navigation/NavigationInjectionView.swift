@@ -79,6 +79,7 @@ struct NavigationInjectionView: View {
             }
             .transformEnvironment(\.frameForParentView) { $0[.tabView] = nil }
             .background(.regularMaterial)
+            .clockOverlay(isVisible: presentedRoute.route.id != "videoPlayer")
         }
         .fullScreenCover(
             item: $coordinator.presentedFullScreen
@@ -89,6 +90,7 @@ struct NavigationInjectionView: View {
                     .removingViewContext(.isTabRoot)
             }
             .transformEnvironment(\.frameForParentView) { $0[.tabView] = nil }
+            .clockOverlay(isVisible: presentedRoute.route.id != "videoPlayer")
         }
         #else
         .sheet(
