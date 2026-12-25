@@ -23,7 +23,9 @@ extension ItemView {
                     Text(firstGenre)
                 }
 
-                if let premiereYear = item.premiereDateYear {
+                if item.type == .episode, let airDate = item.premiereDateLabel {
+                    Text(airDate)
+                } else if let premiereYear = item.premiereDateYear {
                     Text(premiereYear)
                 }
 

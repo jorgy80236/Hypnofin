@@ -35,6 +35,14 @@ struct BaseItemDtoPosterLabel: View {
         return item.seasonEpisodeLabel ?? item.episodeLocator
     }
 
+    private var seriesName: String? {
+        guard item.type == .episode,
+              let name = item.seriesName?.trimmingCharacters(in: .whitespacesAndNewlines),
+              !name.isEmpty else { return nil }
+
+        return name
+    }
+
     private var subtitle: String? {
         guard let subtitle = item.posterSubtitle(using: posterConfiguration.subtitleField),
               item.extraType != nil || subtitle != item.displayTitle else { return nil }
@@ -112,15 +120,27 @@ struct BaseItemDtoPosterLabel: View {
             VStack(spacing: 2) {
                 Text(String.space)
                 Text(String.space)
+
+                if seriesName != nil {
+                    Text(String.space)
+                }
             }
             .font(.footnote)
             .frame(maxWidth: .infinity)
         } content: {
             if isTitlePresented || hasSubtitle {
                 VStack(alignment: .leading, spacing: 2) {
+                    if isTitlePresented, let seriesName {
+                        Text(seriesName)
+                            .font(.footnote)
+                            .fontWeight(.semibold)
+                            .lineLimit(1)
+                    }
+
                     if isTitlePresented {
                         Text(item.displayTitle)
                             .font(.footnote)
+                            .italic(item.type == .episode)
                             .multilineTextAlignment(.leading)
                             .lineLimit(hasSubtitle ? 1 : 2, reservesSpace: true)
                     }
