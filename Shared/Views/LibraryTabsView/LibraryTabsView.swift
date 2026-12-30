@@ -26,7 +26,7 @@ struct LibraryTabsView: View {
         var displayTitle: String {
             switch self {
             case .recommended: L10n.recommended
-            case .library: "Library"
+            case .library: L10n.library
             case .collections: L10n.collections
             case .genres: L10n.genres
             }

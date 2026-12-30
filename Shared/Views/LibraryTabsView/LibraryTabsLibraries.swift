@@ -34,7 +34,7 @@ struct LibraryResumeLibrary: BaseItemKindLibrary {
         self.parentID = parentID
         // Series libraries resume episodes.
         self.libraryItemTypes = itemTypes.contains(.series) ? [.episode] : itemTypes
-        self.parent = .init(displayTitle: "Continue Watching", id: "library-resume-\(parentID ?? itemTypes.map(\.rawValue).joined())")
+        self.parent = .init(displayTitle: L10n.continueWatching, id: "library-resume-\(parentID ?? itemTypes.map(\.rawValue).joined())")
     }
 
     func shouldRefreshForUserDataChange(environment: Empty) -> Bool {
